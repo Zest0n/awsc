@@ -11,4 +11,15 @@ pushnow() {
         if git push origin "$current_branch"; then
             echo "🚀 Successfully synced to GitHub!"
         else
-EOF fi  fi  echo "❌ Push failed! Try 'git pull --rebase origin $current_branch' first."
+            echo "❌ Push failed! Try 'git pull --rebase origin $current_branch' first."
+        fi
+    fi
+}
+EOF
+
+
+
+
+STEP 2
+echo "test -f ~/.bashrc && . ~/.bashrc" >> ~/.bash_profile
+source ~/.bashrc
