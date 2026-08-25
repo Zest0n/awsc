@@ -6,5 +6,3 @@ Disk 1 (1 TB HDD): Contains your Kali Linux root partition (86.96 GB) and its ow
 
 When you ran mountvol /S, Windows mounted the SSD's EFI partition instead of the HDD's. That is why Z:\EFI\kali was not found.
 
-Step 1: Mount the Kali EFI Partition (Disk 1)
-Open Command Prompt as Administrator and run:
