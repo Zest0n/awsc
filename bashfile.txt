@@ -1,0 +1,14 @@
+cat << 'EOF' >> ~/.bashrc
+
+pushnow() {
+    local msg="${1:-Update: $(date '+%Y-%m-%d %H:%M:%S')}"
+    git add .
+    if git diff-index --quiet HEAD -- 2>/dev/null; then
+        echo "⚠️  No changes detected. Working tree clean."
+    else
+        git commit -m "$msg"
+        local current_branch=$(git branch --show-current)
+        if git push origin "$current_branch"; then
+            echo "🚀 Successfully synced to GitHub!"
+        else
+EOF fi  fi  echo "❌ Push failed! Try 'git pull --rebase origin $current_branch' first."
